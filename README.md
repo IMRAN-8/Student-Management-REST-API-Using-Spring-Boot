@@ -86,19 +86,19 @@ The screenshots below show the API testing evidence for this project. Keep the i
 
 ### Screenshot 1
 
-![API testing screenshot 1](Screenshot/1.png)
+![API testing screenshot 1](Screenshort/1.png)
 
 ### Screenshot 2
 
-![API testing screenshot 2](Screenshot/2.png)
+![API testing screenshot 2](Screenshort/2.png)
 
 ### Screenshot 3
 
-![API testing screenshot 3](Screenshot/3.png)
+![API testing screenshot 3](Screenshort/3.png)
 
 ### Screenshot 4
 
-![API testing screenshot 4](Screenshot/4.png)
+![API testing screenshot 4](Screenshort/4.png)
 
 ## Project Deliverables
 
