@@ -82,7 +82,7 @@ The following example shows the data format used to add a student:
 
 ## API Testing Screenshots
 
-The screenshots below show the API testing evidence for this project. Keep the image files inside the folder named `Screenshot` in the project root, using the filenames `1.png`, `2.png`, `3.png`, and `4.png`.
+The screenshots below show the API testing evidence for this project.
 
 ### Screenshot 1
 
